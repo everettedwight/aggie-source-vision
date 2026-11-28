@@ -55,7 +55,7 @@ python -m venv .venv
 🚧 **In progress.** Currently setting up the environment and planning data collection.
 
 - [x] Define categories and labeling rules
-- [ ] Set up Python environment
+- [x] Set up Python environment
 - [ ] Run zero-shot baseline
 - [ ] Collect and label dataset
 - [ ] Train custom classifier
